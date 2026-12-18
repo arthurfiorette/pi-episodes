@@ -3,3 +3,5 @@ allowBuilds:
   # Transitive deps of the pi packages, which this package only needs for types.
   '@google/genai': false
   protobufjs: false
+minimumReleaseAgeExclude:
+  - '@arthurfiorette/biomejs-config@3.0.1'
