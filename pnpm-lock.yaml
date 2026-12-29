@@ -196,7 +196,7 @@ importers:
         version: 4.23.16
       typebox:
         specifier: ^1.3.27
-        version: 1.4.10
+        version: 1.4.11
       typescript:
         specifier: ^7.0.2
         version: 7.1.2
@@ -1058,8 +1058,8 @@ packages:
   typebox@1.3.27:
     resolution: {integrity: sha512-zu+jc1pcy4UiNThxikUr36f0Rybk9PEeCg/NE6adeWr/SKsdNO4EzZHYRDlv2YCVAfj3Odq3dESSo/jNyoBXzA==}
 
-  typebox@1.4.10:
-    resolution: {integrity: sha512-J4vXsQP+0BgbTD/VXngh2nNvCYDoOUmxX86q3f3CMXDns2O5P5HNezEspzwH3pBztHDy6rFQb6X6FqoXsZocqA==}
+  typebox@1.4.11:
+    resolution: {integrity: sha512-CWtbC/RHc/4B7Mboz+8pBLAfCkbFTrSB19+TvWOxPgmHjdPBu8LdyetsXqKYCsvqCry2FuoeDyKFbrxwOUzk5Q==}
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -1947,7 +1947,7 @@ snapshots:
 
   typebox@1.3.27: {}
 
-  typebox@1.4.10: {}
+  typebox@1.4.11: {}
 
   typescript@7.1.2:
     optionalDependencies:
